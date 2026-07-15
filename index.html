@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Tienda de Ian — Vintage & Thrift Sneaker Shop</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            accent: {
+              lime: '#a3e635',    // lime-400
+              neon: '#bef264',    // lime-300
+              orange: '#f97316',  // orange-500
+              violet: '#8b5cf6',  // violet-500
+              pink: '#ec4899',    // pink-500
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+          },
+          animation: {
+            'marquee': 'marquee 25s linear infinite',
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(-50%)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style type="text/css">
+    /* Custom Scrollbar for Streetwear Vibe */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090b; /* zinc-950 */
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272a; /* zinc-800 */
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #a3e635; /* accent-lime */
+    }
+    
+    /* Hide scrollbars but keep functionality */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-accent-lime selection:text-zinc-950 overflow-x-hidden">
+
+  <!-- ACADEMIC TOP BAR (Curso EPT) -->
+  <div class="w-full bg-zinc-900 border-b border-zinc-800 py-2.5 px-4 relative z-50 text-[11px] text-zinc-400">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+        <span class="bg-accent-lime/10 text-accent-lime text-[9px] font-display font-extrabold px-2 py-0.5 rounded border border-accent-lime/20 tracking-wider">
+          💡 PROYECTO ACADÉMICO ESCOLAR
+        </span>
+        <span class="text-zinc-200 font-medium font-display">Curso: <strong class="text-white font-bold">Educación para el Trabajo (EPT)</strong></span>
+      </div>
+      <div class="flex items-center gap-3 text-zinc-500 font-display">
+        <span>Diseño & Emprendimiento: <strong class="text-accent-lime font-bold">Ian O.C.B.</strong></span>
+        <span>|</span>
+        <span class="text-zinc-400 italic">Simulación de Economía Circular</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARQUEE PROMOTION BAR -->
+  <div class="w-full bg-accent-lime text-zinc-950 font-display font-bold py-2 text-xs uppercase tracking-widest overflow-hidden relative z-50 border-b border-zinc-900">
+    <div class="flex whitespace-nowrap animate-marquee">
+      <span class="mx-4">⚡ SNEAKERS DE SEGUNDO USO SELECCIONADOS A MANO ⚡</span>
+      <span class="mx-4">📦 ENVÍOS A TODO EL PERÚ 📦</span>
+      <span class="mx-4">🔥 100% ORIGINALES VERIFICADOS 🔥</span>
+      <span class="mx-4">👟 RECOJO EN TIENDA / DELIVERY EXPRESS 👟</span>
+      <span class="mx-4">⚡ SNEAKERS DE SEGUNDO USO SELECCIONADOS A MANO ⚡</span>
+      <span class="mx-4">📦 ENVÍOS A TODO EL PERÚ 📦</span>
+      <span class="mx-4">🔥 100% ORIGINALES VERIFICADOS 🔥</span>
+      <span class="mx-4">👟 RECOJO EN TIENDA / DELIVERY EXPRESS 👟</span>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-900 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2 group shrink-0">
+          <div class="bg-zinc-900 border border-zinc-800 p-2 rounded-xl group-hover:border-accent-lime transition-all duration-300">
+            <svg class="w-6 h-6 text-accent-lime group-hover:rotate-12 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-lg sm:text-2xl tracking-tighter uppercase leading-none text-white">
+              LA TIENDA DE <span class="text-accent-lime">IAN</span>
+            </span>
+            <span class="text-[10px] text-zinc-500 font-display tracking-widest uppercase mt-0.5">Thrift & Vintage Sneakers</span>
+          </div>
+        </a>
+
+        <!-- Live Search Bar (Desktop) -->
+        <div class="hidden md:flex flex-1 max-w-md relative">
+          <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-zinc-500">
+            <i data-lucide="search" class="w-4 h-4"></i>
+          </span>
+          <input 
+            type="text" 
+            id="search-input-desktop"
+            placeholder="Busca por marca o modelo..." 
+            class="w-full bg-zinc-900 border border-zinc-800 rounded-xl py-2.5 pl-10 pr-4 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-accent-lime focus:ring-1 focus:ring-accent-lime transition-all duration-300"
+          >
+        </div>
+
+        <!-- Controls (Cart and Mobile Search Button) -->
+        <div class="flex items-center gap-3">
+          <!-- Mobile Search Toggle -->
+          <button id="mobile-search-btn" class="md:hidden bg-zinc-900 border border-zinc-800 hover:border-zinc-700 p-3 rounded-xl text-zinc-300 transition-all duration-300">
+            <i data-lucide="search" class="w-5 h-5"></i>
+          </button>
+
+          <!-- Shopping Cart Trigger Button -->
+          <button 
+            id="cart-trigger-btn"
+            class="relative flex items-center gap-2 bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 hover:border-accent-lime py-3 px-4 rounded-xl text-zinc-100 group transition-all duration-300"
+          >
+            <i data-lucide="shopping-bag" class="w-5 h-5 text-zinc-300 group-hover:text-accent-lime transition-colors"></i>
+            <span class="hidden sm:inline font-display text-sm font-semibold">Carrito</span>
+            <!-- Dynamically populated badge -->
+            <span 
+              id="cart-count-badge"
+              class="absolute -top-1.5 -right-1.5 w-5 h-5 bg-accent-lime text-zinc-950 font-display text-xs font-bold rounded-full flex items-center justify-center shadow-[0_0_10px_rgba(163,230,53,0.5)] scale-0 transition-transform duration-300"
+            >
+              0
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Bar Expander -->
+      <div id="mobile-search-container" class="hidden pb-4 md:hidden">
+        <div class="relative">
+          <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-zinc-500">
+            <i data-lucide="search" class="w-4 h-4"></i>
+          </span>
+          <input 
+            type="text" 
+            id="search-input-mobile"
+            placeholder="Busca marca, modelo o categoría..." 
+            class="w-full bg-zinc-900 border border-zinc-800 rounded-xl py-2.5 pl-10 pr-4 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-accent-lime transition-all duration-300"
+          >
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="relative bg-zinc-950 py-12 md:py-20 border-b border-zinc-900 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(163,230,53,0.06),transparent_50%)]"></div>
+    <div class="absolute -left-20 top-20 w-80 h-80 bg-accent-violet/5 rounded-full blur-3xl"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 flex flex-col items-start space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-zinc-800 rounded-full text-xs font-medium text-accent-lime uppercase tracking-widest">
+            <span class="flex h-2 w-2 relative">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-lime opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-accent-lime"></span>
+            </span>
+            Thrift & Vintage Sneakers
+          </div>
+          <h1 class="font-display font-extrabold text-4xl sm:text-6xl text-white tracking-tighter leading-none">
+            ÚNETE AL CLAN DE <br class="hidden sm:inline">
+            LOS <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-lime to-emerald-400">GRAILS VINTAGE</span>
+          </h1>
+          <p class="text-zinc-400 text-sm sm:text-base max-w-lg leading-relaxed font-light">
+            Zapatillas de segundo uso, curadas minuciosamente, desinfectadas con procesos premium y 100% auténticas. Encuentra marcas top a una fracción de su precio original. ¡Una sola talla de cada modelo, sé el primero en comprar!
+          </p>
+          <div class="flex flex-wrap gap-3 w-full sm:w-auto">
+            <a href="#catalogo" class="flex-1 sm:flex-initial text-center bg-accent-lime hover:bg-lime-500 text-zinc-950 font-display font-bold py-3.5 px-8 rounded-xl transition-all duration-300 hover:shadow-[0_0_20px_rgba(163,230,53,0.3)]">
+              Explorar Catálogo
+            </a>
+            <button id="como-funciona-btn" class="flex-1 sm:flex-initial text-center bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 hover:border-zinc-700 text-zinc-300 font-display font-bold py-3.5 px-6 rounded-xl transition-all duration-300">
+              ¿Cómo funciona?
+            </button>
+          </div>
+        </div>
+        <!-- Hero Decorative Card -->
+        <div class="hidden lg:col-span-5 lg:flex justify-end">
+          <div class="relative group">
+            <!-- Glow effect -->
+            <div class="absolute -inset-1.5 bg-gradient-to-r from-accent-lime to-accent-violet rounded-2xl blur opacity-25 group-hover:opacity-40 transition duration-1000 group-hover:duration-200"></div>
+            <!-- Main visual card -->
+            <div class="relative bg-zinc-900 border border-zinc-800 p-6 rounded-2xl w-80 text-left">
+              <div class="relative h-44 rounded-xl overflow-hidden bg-zinc-950 flex items-center justify-center">
+                <img 
+                  src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=600&q=80" 
+                  alt="Jordan 1 Bred Vintage" 
+                  class="object-cover w-full h-full transform group-hover:scale-110 transition duration-500"
+                >
+                <div class="absolute top-3 right-3 bg-accent-lime text-zinc-950 font-display font-bold text-[10px] px-2 py-1 rounded">
+                  ESTADO 9/10
+                </div>
+              </div>
+              <div class="mt-4">
+                <div class="flex justify-between items-center text-xs text-zinc-500 uppercase tracking-widest font-semibold">
+                  <span>JORDAN</span>
+                  <span class="text-accent-lime">RETRO</span>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white mt-1">Air Jordan 1 High "Bred"</h3>
+                <div class="flex items-baseline gap-2 mt-3">
+                  <span class="text-xl font-display font-extrabold text-white">S/. 450</span>
+                  <span class="text-xs text-zinc-500 line-through">S/. 899</span>
+                  <span class="text-xs text-emerald-400 font-semibold font-display">50% DCTO</span>
+                </div>
+                <p class="text-[11px] text-zinc-500 mt-2 italic">Talla: 9.5 US / 43 EUR</p>
+                <div class="mt-4 border-t border-zinc-800 pt-3 flex items-center justify-between">
+                  <span class="text-xs text-zinc-400 font-light flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-accent-lime"></span> Curación premium
+                  </span>
+                  <span class="text-xs font-bold text-accent-lime group-hover:translate-x-1 transition-transform cursor-pointer flex items-center gap-1">
+                    Ver más <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORE CORE / CATALOG SECTION -->
+  <main id="catalogo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    
+    <!-- GRID LAYOUT FOR FILTER + PRODUCTS -->
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10">
+      
+      <!-- 1. LEFT SIDEBAR FILTERS (DESKTOP) -->
+      <aside class="hidden lg:block lg:col-span-3 sticky top-28 self-start h-[calc(100vh-140px)] overflow-y-auto pr-2">
+        <div class="bg-zinc-900 border border-zinc-900 p-6 rounded-2xl space-y-8">
+          <!-- Filter Header -->
+          <div class="flex items-center justify-between pb-4 border-b border-zinc-800">
+            <h2 class="font-display font-bold text-base text-white uppercase tracking-wider flex items-center gap-2">
+              <i data-lucide="sliders-horizontal" class="w-4 h-4 text-accent-lime"></i> Filtros
+            </h2>
+            <button id="clear-filters-btn-desktop" class="text-xs text-zinc-500 hover:text-accent-lime transition-colors">
+              Limpiar Todo
+            </button>
+          </div>
+
+          <!-- Filter by Brand -->
+          <div class="space-y-3">
+            <h3 class="font-display text-xs font-bold uppercase tracking-widest text-zinc-400">Marca</h3>
+            <div class="flex flex-col gap-2" id="brand-filters-container">
+              <!-- Dynamically populated checkboxes -->
+            </div>
+          </div>
+
+          <!-- Filter by Category -->
+          <div class="space-y-3">
+            <h3 class="font-display text-xs font-bold uppercase tracking-widest text-zinc-400">Categoría</h3>
+            <div class="flex flex-col gap-2" id="category-filters-container">
+              <!-- Dynamically populated categories -->
+            </div>
+          </div>
+
+          <!-- Filter by Size -->
+          <div class="space-y-3">
+            <h3 class="font-display text-xs font-bold uppercase tracking-widest text-zinc-400">Talla (US)</h3>
+            <div class="grid grid-cols-4 gap-2" id="size-filters-container">
+              <!-- Dynamically populated sizes buttons -->
+            </div>
+          </div>
+
+          <!-- Filter by Price Range -->
+          <div class="space-y-3">
+            <div class="flex justify-between items-center">
+              <h3 class="font-display text-xs font-bold uppercase tracking-widest text-zinc-400">Precio Máximo</h3>
+              <span id="price-slider-value-desktop" class="text-xs font-semibold text-accent-lime font-display">S/. 1000</span>
+            </div>
+            <input 
+              type="range" 
+              id="price-range-desktop" 
+              min="100" 
+              max="1000" 
+              step="10" 
+              value="1000" 
+              class="w-full accent-accent-lime bg-zinc-800 h-1.5 rounded-lg appearance-none cursor-pointer"
+            >
+            <div class="flex justify-between text-[10px] text-zinc-500">
+              <span>S/. 100</span>
+              <span>S/. 1000</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 2. RIGHT SIDE - PRODUCTS GRID AND MOBILE CONTROLS -->
+      <section class="lg:col-span-9 space-y-6">
+        
+        <!-- MOBILE FILTER BAR & SORTING CONTROLS -->
+        <div class="flex flex-wrap gap-3 items-center justify-between bg-zinc-900 border border-zinc-900 p-4 rounded-2xl">
+          <!-- Mobile Filters Drawer Trigger -->
+          <button 
+            id="mobile-filters-trigger-btn"
+            class="lg:hidden flex items-center gap-2 bg-zinc-950 border border-zinc-800 py-2.5 px-4 rounded-xl text-sm font-semibold hover:border-accent-lime transition-all"
+          >
+            <i data-lucide="sliders-horizontal" class="w-4 h-4 text-accent-lime"></i>
+            Filtrar Zapatillas
+          </button>
+
+          <!-- Dynamic Results Counter -->
+          <p class="text-sm text-zinc-400 font-light">
+            Mostrando <span id="results-count" class="font-semibold text-white">0</span> sneakers
+          </p>
+
+          <!-- Sorting Dropdown -->
+          <div class="flex items-center gap-2">
+            <span class="text-xs text-zinc-500 hidden sm:inline">Ordenar por:</span>
+            <select 
+              id="sort-select"
+              class="bg-zinc-950 border border-zinc-800 text-zinc-200 text-xs rounded-xl py-2 px-3 focus:outline-none focus:border-accent-lime transition-colors"
+            >
+              <option value="featured">Destacados</option>
+              <option value="price-asc">Menor precio</option>
+              <option value="price-desc">Mayor precio</option>
+              <option value="condition-desc">Mejor estado</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- PRODUCTS GRID -->
+        <div 
+          id="products-grid" 
+          class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6"
+        >
+          <!-- Dynamic Sneaker Cards will be generated here -->
+          
+          <!-- Loading skeleton placeholders -->
+          <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 animate-pulse space-y-4">
+            <div class="bg-zinc-950 h-44 rounded-xl"></div>
+            <div class="space-y-2">
+              <div class="h-3 bg-zinc-800 rounded w-1/3"></div>
+              <div class="h-5 bg-zinc-800 rounded w-2/3"></div>
+              <div class="h-4 bg-zinc-800 rounded w-1/2"></div>
+            </div>
+            <div class="h-10 bg-zinc-800 rounded-xl"></div>
+          </div>
+          <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 animate-pulse space-y-4">
+            <div class="bg-zinc-950 h-44 rounded-xl"></div>
+            <div class="space-y-2">
+              <div class="h-3 bg-zinc-800 rounded w-1/3"></div>
+              <div class="h-5 bg-zinc-800 rounded w-2/3"></div>
+              <div class="h-4 bg-zinc-800 rounded w-1/2"></div>
+            </div>
+            <div class="h-10 bg-zinc-800 rounded-xl"></div>
+          </div>
+          <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 animate-pulse space-y-4">
+            <div class="bg-zinc-950 h-44 rounded-xl"></div>
+            <div class="space-y-2">
+              <div class="h-3 bg-zinc-800 rounded w-1/3"></div>
+              <div class="h-5 bg-zinc-800 rounded w-2/3"></div>
+              <div class="h-4 bg-zinc-800 rounded w-1/2"></div>
+            </div>
+            <div class="h-10 bg-zinc-800 rounded-xl"></div>
+          </div>
+        </div>
+
+        <!-- Empty State Container -->
+        <div id="empty-state" class="hidden flex-col items-center justify-center py-20 text-center space-y-4 bg-zinc-900 border border-zinc-900 rounded-2xl p-6">
+          <div class="p-4 bg-zinc-950 border border-zinc-800 text-zinc-500 rounded-2xl">
+            <i data-lucide="frown" class="w-10 h-10"></i>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-display font-bold text-lg text-white">Sin resultados</h3>
+            <p class="text-zinc-400 text-sm max-w-sm">No encontramos zapatillas que coincidan con tus filtros. Prueba buscando otra combinación.</p>
+          </div>
+          <button id="reset-filters-btn-empty" class="bg-accent-lime text-zinc-950 px-5 py-2.5 rounded-xl font-display font-bold text-sm hover:bg-lime-500 transition-colors">
+            Restablecer Filtros
+          </button>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- CART SIDEBAR DRAWER (OVERLAY + DRAWER) -->
+  <div id="cart-drawer-overlay" class="fixed inset-0 bg-black/60 z-50 backdrop-blur-sm pointer-events-none opacity-0 transition-opacity duration-300"></div>
+  <aside 
+    id="cart-drawer"
+    class="fixed top-0 right-0 z-50 w-full sm:w-[450px] h-full bg-zinc-950 border-l border-zinc-900 shadow-2xl flex flex-col translate-x-full transition-transform duration-300"
+  >
+    <!-- Cart Header -->
+    <div class="p-6 border-b border-zinc-900 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="bg-zinc-900 p-2.5 border border-zinc-800 rounded-xl text-accent-lime">
+          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h2 class="font-display font-bold text-lg text-white uppercase tracking-wide">Tu Carrito</h2>
+          <p class="text-xs text-zinc-500 font-light" id="cart-drawer-subtitle">0 productos seleccionados</p>
+        </div>
+      </div>
+      <button id="cart-close-btn" class="p-2 hover:bg-zinc-900 border border-transparent hover:border-zinc-800 rounded-xl text-zinc-400 hover:text-white transition-all">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Cart Body: List of Sneakers (Scrollable) -->
+    <div class="flex-1 overflow-y-auto p-6 space-y-4 no-scrollbar" id="cart-items-container">
+      <!-- Items will be injected dynamically -->
+      
+      <!-- Loading or empty state -->
+      <div class="flex flex-col items-center justify-center h-full text-center space-y-4 py-12">
+        <div class="p-3 bg-zinc-900 border border-zinc-800 rounded-2xl text-zinc-500">
+          <i data-lucide="shopping-cart" class="w-8 h-8"></i>
+        </div>
+        <div>
+          <h3 class="font-display font-semibold text-white">El carrito está vacío</h3>
+          <p class="text-zinc-500 text-xs mt-1 max-w-[240px]">Agrega zapatillas desde nuestro catálogo para realizar tu pedido por WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Footer: Totals and Checkout Button -->
+    <div class="p-6 border-t border-zinc-900 bg-zinc-900/40 space-y-4">
+      <div class="space-y-2">
+        <div class="flex justify-between text-sm text-zinc-400">
+          <span>Subtotal</span>
+          <span id="cart-subtotal" class="font-display font-bold text-zinc-200">S/. 0.00</span>
+        </div>
+        <div class="flex justify-between text-sm text-zinc-400">
+          <span>Método de Entrega</span>
+          <span class="text-zinc-400 text-xs italic">Se define en el checkout</span>
+        </div>
+        <div class="border-t border-zinc-900 my-2 pt-2 flex justify-between items-center">
+          <span class="text-base font-display font-bold text-white uppercase tracking-wider">Total</span>
+          <span id="cart-total" class="text-xl font-display font-extrabold text-accent-lime">S/. 0.00</span>
+        </div>
+      </div>
+
+      <!-- Checkout triggers -->
+      <div class="flex flex-col gap-2">
+        <button 
+          id="checkout-trigger-btn"
+          disabled
+          class="w-full bg-accent-lime hover:bg-lime-500 disabled:bg-zinc-800 disabled:text-zinc-500 disabled:cursor-not-allowed text-zinc-950 font-display font-bold py-4 rounded-xl transition-all duration-300 shadow-[0_0_15px_rgba(163,230,53,0.1)] flex items-center justify-center gap-2"
+        >
+          Proceder al Checkout <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+        <button 
+          id="clear-cart-btn"
+          class="w-full py-2.5 text-xs text-zinc-500 hover:text-red-400 hover:bg-red-500/5 rounded-xl transition-all font-semibold uppercase tracking-wider"
+        >
+          Vaciar Carrito
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MOBILE FILTERS DRAWER (OVERLAY + DRAWER) -->
+  <div id="mobile-filters-overlay" class="fixed inset-0 bg-black/60 z-50 backdrop-blur-sm pointer-events-none opacity-0 transition-opacity duration-300"></div>
+  <aside 
+    id="mobile-filters-drawer"
+    class="fixed top-0 left-0 z-50 w-full sm:w-[400px] h-full bg-zinc-950 border-r border-zinc-900 shadow-2xl flex flex-col -translate-x-full transition-transform duration-300"
+  >
+    <div class="p-6 border-b border-zinc-900 flex items-center justify-between">
+      <h2 class="font-display font-bold text-base text-white uppercase tracking-wider flex items-center gap-2">
+        <i data-lucide="sliders-horizontal" class="w-4 h-4 text-accent-lime"></i> Filtros
+      </h2>
+      <button id="mobile-filters-close-btn" class="p-2 hover:bg-zinc-900 border border-transparent hover:border-zinc-800 rounded-xl text-zinc-400 hover:text-white transition-all">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Scrollable content for filters -->
+    <div class="flex-1 overflow-y-auto p-6 space-y-8 no-scrollbar">
+      <!-- Brand -->
+      <div class="space-y-3">
+        <h3 class="font-display text-xs font-bold uppercase tracking-widest text-zinc-400">Marca</h3>
+        <div class="flex flex-col gap-2" id="brand-filters-container-mobile">
+          <!-- Populated in JS -->
+        </div>
+      </div>
+
+      <!-- Category -->
+      <div class="space-y-3">
+        <h3 class="font-display text-xs font-bold uppercase tracking-widest text-zinc-400">Categoría</h3>
+        <div class="flex flex-col gap-2" id="category-filters-container-mobile">
+          <!-- Populated in JS -->
+        </div>
+      </div>
+
+      <!-- Size -->
+      <div class="space-y-3">
+        <h3 class="font-display text-xs font-bold uppercase tracking-widest text-zinc-400">Talla (US)</h3>
+        <div class="grid grid-cols-4 gap-2" id="size-filters-container-mobile">
+          <!-- Populated in JS -->
+        </div>
+      </div>
+
+      <!-- Max Price Slider -->
+      <div class="space-y-3">
+        <div class="flex justify-between items-center">
+          <h3 class="font-display text-xs font-bold uppercase tracking-widest text-zinc-400">Precio Máximo</h3>
+          <span id="price-slider-value-mobile" class="text-xs font-semibold text-accent-lime font-display">S/. 1000</span>
+        </div>
+        <input 
+          type="range" 
+          id="price-range-mobile" 
+          min="100" 
+          max="1000" 
+          step="10" 
+          value="1000" 
+          class="w-full accent-accent-lime bg-zinc-800 h-1.5 rounded-lg appearance-none cursor-pointer"
+        >
+        <div class="flex justify-between text-[10px] text-zinc-500">
+          <span>S/. 100</span>
+          <span>S/. 1000</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-6 border-t border-zinc-900 bg-zinc-900/40 flex items-center gap-3">
+      <button id="clear-filters-btn-mobile" class="flex-1 py-3 text-xs text-zinc-400 border border-zinc-800 hover:border-zinc-700 rounded-xl transition-all uppercase tracking-wider font-semibold">
+        Limpiar Filtros
+      </button>
+      <button id="apply-filters-btn-mobile" class="flex-1 bg-accent-lime hover:bg-lime-500 text-zinc-950 font-display font-bold py-3 rounded-xl transition-all">
+        Aplicar Filtros
+      </button>
+    </div>
+  </aside>
+
+  <!-- SNEAKER DETAIL MODAL (GENERIC OVERLAY) -->
+  <div 
+    id="detail-modal" 
+    class="fixed inset-0 bg-black/80 z-50 backdrop-blur-sm pointer-events-none opacity-0 flex items-center justify-center p-4 transition-opacity duration-300"
+  >
+    <div 
+      id="detail-modal-card" 
+      class="bg-zinc-950 border border-zinc-900 rounded-2xl w-full max-w-3xl overflow-hidden shadow-2xl relative scale-95 opacity-0 transition-all duration-300 max-h-[90vh] flex flex-col"
+    >
+      <!-- Close button overlay (desktop-focused but perfect for mobile too) -->
+      <button 
+        id="detail-modal-close-btn" 
+        class="absolute top-4 right-4 z-10 bg-zinc-900/60 hover:bg-zinc-900 border border-zinc-800 hover:border-zinc-700 p-2.5 rounded-xl text-zinc-400 hover:text-white transition-all shadow-md"
+      >
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Scrollable content wrapper -->
+      <div class="overflow-y-auto no-scrollbar flex-1">
+        <div class="grid grid-cols-1 md:grid-cols-2">
+          <!-- Sneaker Image Section -->
+          <div class="relative bg-zinc-900 min-h-[300px] md:min-h-[400px] flex items-center justify-center p-4 border-b md:border-b-0 md:border-r border-zinc-900">
+            <img 
+              id="detail-image" 
+              src="" 
+              alt="" 
+              class="object-cover w-full h-full absolute inset-0"
+            >
+            <div id="detail-badge-container" class="absolute top-4 left-4 flex flex-col gap-1.5 z-10">
+              <!-- Dynamically populated tags -->
+            </div>
+          </div>
+
+          <!-- Sneaker Details Info Section -->
+          <div class="p-6 md:p-8 flex flex-col justify-between h-full space-y-6">
+            <div class="space-y-4">
+              <div class="flex justify-between items-center text-xs text-zinc-500 uppercase font-display font-semibold tracking-widest">
+                <span id="detail-brand"></span>
+                <span id="detail-category" class="text-accent-lime font-bold"></span>
+              </div>
+              <h2 id="detail-title" class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight leading-none"></h2>
+              
+              <div class="flex items-baseline gap-3">
+                <span id="detail-price-offer" class="text-3xl font-display font-extrabold text-white"></span>
+                <span id="detail-price-original" class="text-sm text-zinc-500 line-through"></span>
+                <span id="detail-discount" class="text-xs text-emerald-400 font-semibold bg-emerald-500/10 px-2.5 py-1 rounded"></span>
+              </div>
+
+              <!-- Sizes list -->
+              <div class="border-y border-zinc-900 py-4 my-2 flex items-center justify-between text-sm">
+                <div>
+                  <p class="text-zinc-500 text-xs uppercase font-semibold tracking-wider mb-1">Talla US</p>
+                  <p id="detail-size-us" class="font-display font-bold text-base text-zinc-100 bg-zinc-900 px-3.5 py-1.5 rounded-lg border border-zinc-800 inline-block"></p>
+                </div>
+                <div class="text-right">
+                  <p class="text-zinc-500 text-xs uppercase font-semibold tracking-wider mb-1">Talla EUR</p>
+                  <p id="detail-size-eur" class="font-display font-bold text-base text-zinc-100 bg-zinc-900 px-3.5 py-1.5 rounded-lg border border-zinc-800 inline-block"></p>
+                </div>
+              </div>
+
+              <!-- Conservation State & Deep Details -->
+              <div class="space-y-2">
+                <h4 class="font-display text-xs font-bold uppercase tracking-wider text-zinc-400">Estado de Conservación</h4>
+                <div class="flex items-center gap-2 bg-zinc-900 border border-zinc-800 p-3 rounded-xl">
+                  <div class="h-9 w-9 bg-accent-lime/10 border border-accent-lime/20 flex items-center justify-center rounded-lg text-accent-lime font-display font-bold text-sm shrink-0">
+                    <span id="detail-state-value"></span>
+                  </div>
+                  <p class="text-xs text-zinc-400 font-light" id="detail-state-desc"></p>
+                </div>
+              </div>
+
+              <!-- Specific Sneaker Details -->
+              <div class="space-y-1.5">
+                <h4 class="font-display text-xs font-bold uppercase tracking-wider text-zinc-400">Detalles de uso</h4>
+                <p id="detail-text" class="text-zinc-400 text-xs leading-relaxed font-light"></p>
+              </div>
+            </div>
+
+            <!-- Modal Action Buttons -->
+            <div class="pt-4 border-t border-zinc-900 flex flex-col sm:flex-row gap-3">
+              <button 
+                id="detail-add-to-cart-btn"
+                class="flex-1 bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 hover:border-accent-lime text-zinc-100 font-display font-bold py-3.5 px-6 rounded-xl transition-all duration-300 flex items-center justify-center gap-2"
+              >
+                <i data-lucide="shopping-bag" class="w-4 h-4"></i> Añadir al Carrito
+              </button>
+              <button 
+                id="detail-buy-now-btn"
+                class="flex-1 bg-accent-lime hover:bg-lime-500 text-zinc-950 font-display font-bold py-3.5 px-6 rounded-xl transition-all duration-300 hover:shadow-[0_0_15px_rgba(163,230,53,0.3)] flex items-center justify-center gap-2"
+              >
+                Comprar Directo <i data-lucide="zap" class="w-4 h-4 text-zinc-950 fill-zinc-950"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL FORM (OVERLAY + CARD) -->
+  <div 
+    id="checkout-modal" 
+    class="fixed inset-0 bg-black/85 z-50 backdrop-blur-sm pointer-events-none opacity-0 flex items-center justify-center p-4 transition-opacity duration-300"
+  >
+    <div 
+      id="checkout-modal-card" 
+      class="bg-zinc-950 border border-zinc-900 rounded-2xl w-full max-w-md overflow-hidden shadow-2xl relative scale-95 opacity-0 transition-all duration-300"
+    >
+      <!-- Close Button -->
+      <button 
+        id="checkout-close-btn" 
+        class="absolute top-4 right-4 p-2 hover:bg-zinc-900 border border-transparent hover:border-zinc-800 rounded-xl text-zinc-400 hover:text-white transition-all z-10"
+      >
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Checkout Form -->
+      <form id="checkout-form" class="p-6 sm:p-8 space-y-6">
+        <div class="flex items-center gap-3">
+          <div class="bg-accent-lime/10 p-2.5 rounded-xl text-accent-lime">
+            <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-lg text-white uppercase tracking-wider">Confirmar Pedido</h3>
+            <p class="text-xs text-zinc-500 font-light">Completa tus datos para enviar tu orden por WhatsApp</p>
+          </div>
+        </div>
+
+        <!-- Form fields -->
+        <div class="space-y-4">
+          <!-- Name Input -->
+          <div>
+            <label for="checkout-name" class="block font-display text-xs font-bold uppercase tracking-widest text-zinc-400 mb-1.5">Nombre Completo <span class="text-accent-lime">*</span></label>
+            <input 
+              type="text" 
+              id="checkout-name" 
+              required
+              placeholder="Ingresa tu nombre..." 
+              class="w-full bg-zinc-900 border border-zinc-800 rounded-xl py-3 px-4 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-accent-lime focus:ring-1 focus:ring-accent-lime transition-all"
+            >
+          </div>
+
+          <!-- Phone Input -->
+          <div>
+            <label for="checkout-phone" class="block font-display text-xs font-bold uppercase tracking-widest text-zinc-400 mb-1.5">Celular / WhatsApp <span class="text-accent-lime">*</span></label>
+            <input 
+              type="tel" 
+              id="checkout-phone" 
+              required
+              placeholder="Ej. +51 987 654 321" 
+              class="w-full bg-zinc-900 border border-zinc-800 rounded-xl py-3 px-4 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-accent-lime focus:ring-1 focus:ring-accent-lime transition-all"
+            >
+          </div>
+
+          <!-- Delivery Method Select -->
+          <div>
+            <label class="block font-display text-xs font-bold uppercase tracking-widest text-zinc-400 mb-1.5">Método de entrega <span class="text-accent-lime">*</span></label>
+            <div class="grid grid-cols-2 gap-3">
+              <label 
+                id="method-recojo-label"
+                class="flex flex-col items-center gap-1.5 bg-zinc-900 border-2 border-accent-lime p-3 rounded-xl cursor-pointer hover:bg-zinc-900/50 transition-all text-center group"
+              >
+                <input 
+                  type="radio" 
+                  name="delivery-method" 
+                  value="recojo" 
+                  checked
+                  class="hidden"
+                >
+                <i data-lucide="map-pin" class="w-4 h-4 text-accent-lime"></i>
+                <span class="font-display font-semibold text-xs text-white">Recojo en Tienda</span>
+                <span class="text-[9px] text-zinc-500 font-light">Sin recargo, Lima</span>
+              </label>
+              
+              <label 
+                id="method-delivery-label"
+                class="flex flex-col items-center gap-1.5 bg-zinc-900 border-2 border-transparent p-3 rounded-xl cursor-pointer hover:bg-zinc-900/50 transition-all text-center group"
+              >
+                <input 
+                  type="radio" 
+                  name="delivery-method" 
+                  value="delivery"
+                  class="hidden"
+                >
+                <i data-lucide="truck" class="w-4 h-4 text-zinc-500 group-hover:text-accent-lime transition-colors"></i>
+                <span class="font-display font-semibold text-xs text-zinc-400 group-hover:text-zinc-200 transition-colors">Delivery Express</span>
+                <span class="text-[9px] text-zinc-500 font-light">+ S/. 15 adicional</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Delivery Address Input (Conditional) -->
+          <div id="address-container" class="hidden">
+            <label for="checkout-address" class="block font-display text-xs font-bold uppercase tracking-widest text-zinc-400 mb-1.5">Dirección de Envío <span class="text-accent-lime">*</span></label>
+            <textarea 
+              id="checkout-address" 
+              placeholder="Calle, Av, Número, Dpto, Distrito..." 
+              rows="2"
+              class="w-full bg-zinc-900 border border-zinc-800 rounded-xl py-3 px-4 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-accent-lime focus:ring-1 focus:ring-accent-lime transition-all resize-none"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- Order Summary Inside Checkout -->
+        <div class="bg-zinc-900 p-4 border border-zinc-800 rounded-xl space-y-2">
+          <div class="flex justify-between items-center text-xs text-zinc-500 font-semibold uppercase">
+            <span>Resumen del pedido</span>
+            <span id="checkout-summary-count">0 items</span>
+          </div>
+          <div class="border-t border-zinc-800/60 my-1 pt-1.5 flex justify-between items-center">
+            <span class="text-xs font-bold text-zinc-300">Total a Pagar</span>
+            <span id="checkout-summary-total" class="font-display font-extrabold text-base text-accent-lime">S/. 0</span>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <button 
+          type="submit" 
+          class="w-full bg-accent-lime hover:bg-lime-500 text-zinc-950 font-display font-bold py-4 rounded-xl transition-all duration-300 hover:shadow-[0_0_20px_rgba(163,230,53,0.3)] flex items-center justify-center gap-2 text-sm sm:text-base"
+        >
+          Enviar Pedido por WhatsApp <i data-lucide="send" class="w-4.5 h-4.5"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS BOTTOM DRAWER/POPUP (UX NICETY) -->
+  <div id="how-modal" class="fixed inset-0 bg-black/80 z-50 backdrop-blur-sm pointer-events-none opacity-0 flex items-center justify-center p-4 transition-opacity duration-300">
+    <div class="bg-zinc-950 border border-zinc-900 rounded-2xl w-full max-w-lg overflow-hidden shadow-2xl relative scale-95 transition-all duration-300 p-6 sm:p-8 space-y-6">
+      <button id="how-close-btn" class="absolute top-4 right-4 p-2 hover:bg-zinc-900 border border-transparent hover:border-zinc-800 rounded-xl text-zinc-400 hover:text-white transition-all">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      
+      <div class="flex items-center gap-3">
+        <div class="bg-accent-lime/10 p-2.5 rounded-xl text-accent-lime">
+          <i data-lucide="info" class="w-5 h-5"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-white uppercase tracking-wider">¿Cómo comprar en Ian's Thrift?</h3>
+      </div>
+
+      <div class="space-y-4 text-sm text-zinc-400 font-light">
+        <div class="flex gap-3">
+          <div class="h-6 w-6 bg-zinc-900 border border-zinc-800 rounded-full flex items-center justify-center text-xs font-bold text-accent-lime shrink-0">1</div>
+          <p><strong class="text-white font-medium">Explora y filtra:</strong> Encuentra tus marcas favoritas filtrando por marca, talla o precio. Revisa el estado de la zapatilla (8/10, 9.5/10, etc.).</p>
+        </div>
+        <div class="flex gap-3">
+          <div class="h-6 w-6 bg-zinc-900 border border-zinc-800 rounded-full flex items-center justify-center text-xs font-bold text-accent-lime shrink-0">2</div>
+          <p><strong class="text-white font-medium">Añade al carrito:</strong> Guarda las zapatillas que te encantan. Recuerda que al ser de segundo uso curadas, **solo tenemos un stock de 1 unidad por zapatilla**.</p>
+        </div>
+        <div class="flex gap-3">
+          <div class="h-6 w-6 bg-zinc-900 border border-zinc-800 rounded-full flex items-center justify-center text-xs font-bold text-accent-lime shrink-0">3</div>
+          <p><strong class="text-white font-medium">Completa el Checkout:</strong> Llena tu nombre, celular y elige entre Recojo en Tienda o Delivery express (+ S/. 15).</p>
+        </div>
+        <div class="flex gap-3">
+          <div class="h-6 w-6 bg-zinc-900 border border-zinc-800 rounded-full flex items-center justify-center text-xs font-bold text-accent-lime shrink-0">4</div>
+          <p><strong class="text-white font-medium">Envía tu Orden:</strong> El sistema generará tu mensaje estructurado. Serás redirigido a WhatsApp Web para enviar el pedido a Ian con un solo click. ¡Listo, coordinamos el pago por Yape/Plin!</p>
+        </div>
+      </div>
+
+      <button id="how-understand-btn" class="w-full bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-white font-display font-bold py-3 rounded-xl transition-all">
+        ¡Entendido, a comprar!
+      </button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-zinc-950 border-t border-zinc-900 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+      <div class="grid grid-cols-1 sm:grid-cols-12 gap-8 items-center border-b border-zinc-900 pb-10">
+        <div class="sm:col-span-6 space-y-3">
+          <a href="#" class="flex items-center justify-center sm:justify-start gap-2">
+            <span class="font-display font-extrabold text-xl tracking-tighter uppercase leading-none text-white">
+              LA TIENDA DE <span class="text-accent-lime">IAN</span>
+            </span>
+          </a>
+          <p class="text-xs text-zinc-500 max-w-xs font-light mx-auto sm:mx-0">
+            La mejor selección de zapatillas vintage y de segundo uso en Lima, Perú. Curadas a mano y tratadas profesionalmente.
+          </p>
+        </div>
+        <div class="sm:col-span-6 flex flex-wrap justify-center sm:justify-end gap-6 text-xs text-zinc-400 font-semibold tracking-wider uppercase">
+          <a href="#" class="hover:text-accent-lime transition-colors">Términos</a>
+          <a href="#" class="hover:text-accent-lime transition-colors">Privacidad</a>
+          <a href="#catalogo" class="hover:text-accent-lime transition-colors">Colecciones</a>
+          <a href="https://github.com" target="_blank" class="hover:text-accent-lime transition-colors">GitHub Pages</a>
+        </div>
+      </div>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500 font-light">
+        <p>&copy; 2026 La Tienda de Ian. Todos los derechos reservados. Proyecto Académico.</p>
+        <div class="flex items-center gap-1">
+          Hecho con <span class="text-red-500">❤️</span> para el curso de Desarrollo Web Estático.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Link to JS logic file -->
+  <script src="app.js"></script>
+</body>
+</html>
