@@ -1,12 +1,12 @@
 /**
- * LA TIENDA DE IAN — VINTAGE & THRIFT SNEAKER SHOP
+ * LA TIENDA NOVUS — VINTAGE & THRIFT SNEAKER SHOP
  * JS Logic & Frontend Architecture (GitHub Pages Ready)
  */
 
 // Global State
 let allSneakers = [];
 let filteredSneakers = [];
-let cart = JSON.parse(localStorage.getItem('ian_thrift_cart')) || [];
+let cart = JSON.parse(localStorage.getItem('novus_thrift_cart')) || [];
 
 const activeFilters = {
   search: '',
@@ -17,7 +17,7 @@ const activeFilters = {
   sort: 'featured'
 };
 
-// WhatsApp Config (Change to Ian's real phone if needed)
+// WhatsApp Config (Change to real phone if needed)
 const WHATSAPP_PHONE = '51951810545'; 
 
 // DOM Elements Object Cache
@@ -721,7 +721,7 @@ function clearCart() {
  */
 function updateCartUI() {
   // Save state
-  localStorage.setItem('ian_thrift_cart', JSON.stringify(cart));
+  localStorage.setItem('novus_thrift_cart', JSON.stringify(cart));
 
   // Count & Badge
   const totalItems = cart.length;
@@ -983,7 +983,7 @@ function handleCheckoutSubmit(e) {
   }
 
   // Formatting WhatsApp text structure
-  let message = `¡Hola Ian! Me interesa comprar en tu tienda. Aquí está mi pedido:\n\n`;
+  let message = `¡Hola! Me interesa comprar en tu tienda. Aquí está mi pedido:\n\n`;
   message += itemsListText;
   message += `\n🛒 *Total*: ${finalTotalText}\n\n`;
   message += `👤 *Cliente*: ${name}\n`;
